@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Dewidar, Senior Flutter Developer</title>
+  <meta name="description" content="Senior Flutter developer and team lead in Cairo. I build school apps for iOS, Android and the web: bus tracking, lunch shops, pick-up, chat and video calls.">
+  <meta property="og:title" content="Mohamed Dewidar, Senior Flutter Developer">
+  <meta property="og:description" content="I build the apps a school day runs on. Flutter for iOS, Android and the web.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dewidarr.github.io/Mohamed-Dewidar/">
+  <meta name="theme-color" content="#ffc62b">
+  <link rel="icon" type="image/jpeg" href="assets/favicon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&display=swap">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to my work</a>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="top" aria-label="Main">
+      <strong>Mohamed Dewidar</strong>
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <h1>I build the apps a school day runs on.</h1>
+    <div class="intro">
+      <p>I am a senior Flutter developer and team lead in Cairo. At Trispects I build the Cogens platform, used by more than 12,000 people in over 20 schools, on iOS, Android and the web.</p>
+      <div class="actions">
+        <a class="btn main" href="assets/resume/Mohamed_dewidar_Senior_Flutter_CV.pdf" download>Download my CV</a>
+        <a class="btn" href="mailto:mohamed.dewidar28@gmail.com">Email me</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="day" id="work">
+    <div class="wrap">
+      <ol tabindex="0" aria-label="Five apps through one school day">
+        <li style="--i:0">
+          <time datetime="07:15">7:15</time>
+          <div class="shot"><img src="assets/screens/bus.webp" width="206" height="433" alt="Bus Driver app showing a route on a map"></div>
+          <h3>The bus sets off</h3>
+          <p>Bus Driver shares its live GPS position and tracks who is on board.</p>
+          <div class="stores"><a href="https://apps.apple.com/eg/app/cogens-bus-driver/id6479618217">App Store</a><a href="https://play.google.com/store/apps/details?id=com.trispects.school.bus.driver">Google Play</a></div>
+        </li>
+        <li style="--i:1">
+          <time datetime="08:30">8:30</time>
+          <div class="shot"><img src="assets/screens/student.webp" width="206" height="403" alt="Student app home page with attendance and assignments"></div>
+          <h3>Class begins</h3>
+          <p>Students check their schedule, grades, attendance and assignments.</p>
+          <div class="stores"><a href="https://apps.apple.com/eg/app/cogens-student/id6476619759">App Store</a><a href="https://play.google.com/store/apps/details?id=com.trispects.school.students">Google Play</a></div>
+        </li>
+        <li style="--i:2">
+          <time datetime="12:00">12:00</time>
+          <div class="shot"><img src="assets/screens/outlet.webp" width="520" height="1024" alt="Cogens Outlet app, choosing lunch for several days"></div>
+          <h3>Lunch arrives</h3>
+          <p>Cogens Outlet, new in December 2026. Families order lunches, supply packs and uniforms.</p>
+          <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.trispects.outlet">Google Play</a><a href="https://outlet.cogens.com/">Website</a></div>
+        </li>
+        <li style="--i:3">
+          <time datetime="15:00">15:00</time>
+          <div class="shot"><img src="assets/screens/staff.webp" width="182" height="375" alt="Staff app, selecting students for pick-up"></div>
+          <h3>Pick-up time</h3>
+          <p>Staff see which children are being collected and confirm each one.</p>
+          <div class="stores"><a href="https://apps.apple.com/eg/app/cogens-staff/id1607885245">App Store</a><a href="https://play.google.com/store/apps/details?id=com.trispects.school.management">Google Play</a></div>
+        </li>
+        <li style="--i:4">
+          <time datetime="19:00">19:00</time>
+          <div class="shot"><img src="assets/screenshots/cogens/parent/1.webp" width="230" height="498" alt="Parent app home page"></div>
+          <h3>Parents catch up</h3>
+          <p>Parents read announcements, pay bills, book appointments and call the teacher.</p>
+          <div class="stores"><a href="https://apps.apple.com/eg/app/cogens-parent/id1607885469">App Store</a><a href="https://play.google.com/store/apps/details?id=com.trispects.school.parents">Google Play</a></div>
+        </li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="wrap">
+    <h2>What it takes behind the screens</h2>
+    <p class="lead">I work on the whole product: architecture, the Flutter apps, parts of the Django back end, and the store releases.</p>
+    <div class="built">
+      <div>
+        <h3>Chat, calls and meetings</h3>
+        <p>In-app chat for four apps and the web console, plus voice and video calls and group meetings. Built with LiveKit and WebRTC, with CallKit and VoIP push so an iPhone rings when it is locked.</p>
+      </div>
+      <div>
+        <h3>Payments and shops</h3>
+        <p>Stripe, PayPal and Interac with saved cards, subscriptions, refunds and promo codes. Amounts are split in whole cents, so nothing is lost to rounding.</p>
+      </div>
+      <div>
+        <h3>One codebase, many schools</h3>
+        <p>A Flutter monorepo of about 347,000 lines. Each school has its own branding, modules and database, and a new school is a configuration task, not a new release.</p>
+      </div>
+      <div>
+        <h3>AI that keeps data at home</h3>
+        <p>A school assistant, spreadsheet import and timetable generator on a self-hosted language model. Student data never leaves the server.</p>
+      </div>
+      <div>
+        <h3>Works with a weak signal</h3>
+        <p>Offline-first sync with Hive cut sync errors by 70%. Profiling cut memory use by 35% and load times by 50%.</p>
+      </div>
+      <div>
+        <h3>Readable for everyone</h3>
+        <p>Six languages including right-to-left Arabic, on-device translation, large text, screen reader labels and WCAG colour contrast.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>The web side, also in Flutter</h2>
+    <div class="web">
+      <div>
+        <img src="assets/screens/admin.webp" width="890" height="412" loading="lazy" alt="Cogens school admin console with its module menu">
+        <h3>School admin console</h3>
+        <p>46 modules for running a school. In 2026 I cut the download from 13.3 to 10.2 MB and added global search, bulk actions, dark mode and an audit log.</p>
+        <div class="stores"><a href="https://school.cogens.com/">school.cogens.com</a></div>
+      </div>
+      <div>
+        <img src="assets/screens/vendor.webp" width="890" height="414" loading="lazy" alt="Cogens vendor console with order filters and export buttons">
+        <h3>Vendor console</h3>
+        <p>Caterers manage orders, refunds, promo codes and subscriptions, and export spreadsheets and labels.</p>
+        <div class="stores"><a href="https://vendor.cogens.com/">vendor.cogens.com</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="panel">
+    <div class="wrap">
+      <h2>Beyond schools</h2>
+      <div class="more">
+        <div class="shot"><img src="assets/screenshots/3i-vision/3i-vision%20app/1.webp" width="230" height="499" loading="lazy" alt="WatchArea app dashboard"></div>
+        <div class="list">
+          <div>
+            <h3>WatchArea, 3I Vision</h3>
+            <p>A security app that shows live camera feeds with people and licence-plate detection.</p>
+            <div class="stores"><a href="https://apps.apple.com/eg/app/3i-vision/id6670479729">App Store</a><a href="https://play.google.com/store/apps/details?id=com.vision.watcharea">Google Play</a></div>
+          </div>
+          <div>
+            <h3>Adahi VisionOps, Saudi Arabia</h3>
+            <p>Connects live camera streams to computer-vision services for automatic monitoring. Fully in right-to-left Arabic.</p>
+            <div class="stores"><a href="https://play.google.com/store/apps/details?id=com.adahi.visionops.app.sa">Google Play</a></div>
+          </div>
+          <div>
+            <h3>Aramco inventory</h3>
+            <p>An internal inventory app built offline-first, with a local database that syncs later.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="wrap" id="experience">
+    <h2>Experience</h2>
+    <div class="jobs">
+      <article class="job">
+        <p class="when">Jan 2020 to now</p>
+        <div>
+          <h3>Senior Flutter Developer</h3>
+          <p class="where">Trispects, Nasr City, Egypt</p>
+          <ul>
+            <li>Architect of the Cogens platform: four mobile apps, three Flutter Web consoles and shared packages used by up to four apps each.</li>
+            <li>Built chat, calls and online meetings in 2026, released behind switches so live student dismissal was never at risk.</li>
+            <li>Built Cogens Outlet, a school shopping marketplace: one Flutter codebase for phones and the website, with a Django back end.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Jul 2024 to Jan 2026</p>
+        <div>
+          <h3>Team Lead, Flutter</h3>
+          <p class="where">3I Vision, Giza, Egypt</p>
+          <ul>
+            <li>Led five Flutter developers, from architecture to store release.</li>
+            <li>Added unit and widget tests and structured code review, which cut production crashes by 60%.</li>
+            <li>Made the app start 40% faster using Dart isolates and careful memory use.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job">
+        <p class="when">Oct 2018 to Sep 2019</p>
+        <div>
+          <h3>Android Developer</h3>
+          <p class="where">Kan-4u, Nasr City, Egypt</p>
+          <ul>
+            <li>Built native Android apps in Java and Kotlin, and cut crashes by 45%.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap" id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div><dt>Languages</dt><dd>Dart, Kotlin, Java, Python, JavaScript, SQL</dd></div>
+      <div><dt>Apps</dt><dd>Flutter, Flutter Web, Android SDK, platform channels</dd></div>
+      <div><dt>State</dt><dd>BLoC, Cubit, Riverpod, Provider, GetX</dd></div>
+      <div><dt>Architecture</dt><dd>Clean Architecture, MVVM, SOLID, monorepos, multi-tenant, offline-first</dd></div>
+      <div><dt>Real time</dt><dd>LiveKit, WebRTC, CallKit, PushKit, WebSockets, Centrifugo, Firebase Cloud Messaging</dd></div>
+      <div><dt>Payments</dt><dd>Stripe, PayPal, Interac e-Transfer, PayTabs</dd></div>
+      <div><dt>Back end and data</dt><dd>Django REST Framework, REST, GraphQL, Firebase, Hive, SQLite</dd></div>
+      <div><dt>AI</dt><dd>Self-hosted models with Ollama, tool calling, Google ML Kit</dd></div>
+      <div><dt>Release and quality</dt><dd>App Store Connect, TestFlight, Google Play, Fastlane, GitHub Actions, Azure DevOps, unit, widget and integration tests</dd></div>
+    </dl>
+  </section>
+
+  <section class="wrap about">
+    <img src="assets/profile.jpg" width="960" height="1280" loading="lazy" alt="Mohamed Dewidar">
+    <div>
+      <h2>About me</h2>
+      <p>I started with native Android in 2018 and moved to Flutter in 2020. Since then I have shipped apps for parents, teachers, drivers and security teams, and led a team of five.</p>
+      <p>I have a degree in Computer Science from Mansoura University. Arabic is my first language and I speak fluent English. I am open to senior and team lead roles.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <h2>Tell me what you are building</h2>
+    <a class="mail" href="mailto:mohamed.dewidar28@gmail.com">mohamed.dewidar28@gmail.com</a>
+    <ul>
+      <li><a href="tel:+201272553815">+20 127 255 3815</a></li>
+      <li><a href="https://www.linkedin.com/in/mohamed-dewidar-flutter/">LinkedIn</a></li>
+      <li><a href="https://github.com/dewidarr">GitHub</a></li>
+      <li><a href="assets/resume/Mohamed_dewidar_Senior_Flutter_CV.pdf" download>Download my CV</a></li>
+      <li><span>Nasr City, Cairo, Egypt</span></li>
+    </ul>
+    <small>Cogens apps are products of Trispects. WatchArea is a product of 3I Vision.</small>
+  </div>
+</footer>
+</body>
+</html>
