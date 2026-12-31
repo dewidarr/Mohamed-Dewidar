@@ -55,7 +55,7 @@ ul { padding: 0; list-style: none; }
 
 /* The school day: a real sequence, so it reads left to right by time */
 .day { margin-top: -15rem; }
-.day ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.75rem; }
+.day ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.4rem; }
 .day time { display: block; font-weight: 800; font-size: 1.5rem; letter-spacing: -.02em; padding-bottom: .6rem; }
 .shot { aspect-ratio: 230 / 440; border-radius: 22px; overflow: hidden; border: 5px solid var(--navy); background: var(--navy); }
 .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 16px; }
@@ -79,7 +79,7 @@ h2 { text-wrap: balance; font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.08;
 .built p, .web p, .more p { color: var(--ink-soft); max-width: 58ch; }
 
 .web { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem; padding-top: 3rem; }
-.web img { width: 100%; aspect-ratio: 16 / 7.4; object-fit: cover; object-position: top; border-radius: 10px; border: 1px solid #c9d5ea; margin-bottom: 1.1rem; }
+.web img { width: 100%; aspect-ratio: 882 / 293; object-fit: cover; object-position: top; border-radius: 10px; border: 1px solid #c9d5ea; margin-bottom: 1.1rem; }
 
 .panel { background: var(--sky); margin-top: clamp(4.5rem, 9vw, 7.5rem); padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
 .more { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 2.5rem 4rem; padding-top: 2.5rem; align-items: start; }
