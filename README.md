@@ -92,7 +92,7 @@ Senior Flutter Developer from Nasr City, Egypt 🇪🇬 with over 5 years of exp
 - 📱 Phone: [+20 1272553815](tel:+201272553815)
 - 💼 LinkedIn: [linkedin.com/in/mohamed-dewidar-flutter](https://www.linkedin.com/in/mohamed-dewidar-flutter)
 - 🐙 GitHub: [github.com/dewidarr](https://github.com/dewidarr)
-- 🌐 Portfolio: [eslamabid175.github.io](https://dewidarr.github.io/Mohamed-Dewidar/)
+- 🌐 Portfolio: [dewidarr.github.io/Mohamed-Dewidar](https://dewidarr.github.io/Mohamed-Dewidar/)
 
 ---
 
