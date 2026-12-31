@@ -1,4 +1,4 @@
-/* Portfolio styles. One page, one typeface, no framework. */
+/* Portfolio styles. Two pages, one typeface, no framework. */
 :root {
   --bus: #ffc62b;        /* school-bus yellow, used for the hero only */
   --navy: #12284f;       /* text and footer */
@@ -112,10 +112,35 @@ h2 { text-wrap: balance; font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.08;
 .foot li a, .foot li span { display: inline-block; padding: .4rem 0; }
 .foot small { display: block; padding-top: 3rem; color: #c3d0e8; font-size: .9375rem; }
 
+.day .all { padding-top: 2.5rem; }
+.day .all a { color: var(--navy); }
+
+.talk { display: grid; grid-template-columns: minmax(0, 1fr) 215px 215px; gap: 2.5rem; align-items: center; }
+.talk figcaption { padding-top: .9rem; color: var(--ink-soft); font-size: 1rem; line-height: 1.4; }
+
+/* Projects page */
+.hero.short { padding-bottom: 3.5rem; }
+.hero.short h1 { padding-top: clamp(1.5rem, 4vw, 3rem); }
+.hero.short p { font-size: 1.25rem; padding-top: 1.25rem; }
+.top strong a { text-decoration: none; }
+.top [aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+#projects section:first-child { padding-top: clamp(3.5rem, 6vw, 5rem); }
+.projs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 3.5rem; padding-top: 2.75rem; }
+.proj { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 1.75rem; align-items: start; }
+.proj.wide { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; align-content: start; }
+.proj.wide > img { width: 100%; border-radius: 10px; border: 1px solid #c9d5ea; }
+.proj.plain { grid-template-columns: minmax(0, 1fr); background: var(--sky); border-radius: 14px; padding: 1.75rem; }
+.proj h3 { font-size: 1.375rem; line-height: 1.25; letter-spacing: -.01em; padding-bottom: .5rem; }
+.proj p { color: var(--ink-soft); max-width: 58ch; }
+.proj .tech, .proj .note { padding-top: .75rem; font-size: 1rem; }
+.proj .tech b { color: var(--navy); }
+
 @media (max-width: 960px) {
+  .projs { grid-template-columns: 1fr; }
   .intro { grid-template-columns: 1fr; }
   /* phones: swipe through the day */
   .day .wrap { width: 100%; }
+  .day .wrap.all { width: min(100% - 2.5rem, var(--wrap)); }
   .day ol { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 215px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-left: 1.25rem; padding: 0 1.25rem 1rem; }
   .day li { scroll-snap-align: start; }
 }
@@ -123,6 +148,11 @@ h2 { text-wrap: balance; font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.08;
   .built, .web, .more, .job, .about { grid-template-columns: 1fr; }
   .more > .shot, .about img { max-width: 230px; }
   .about { gap: 2rem; }
+  .talk { grid-template-columns: repeat(2, minmax(0, 215px)); gap: 1.5rem; }
+  .talk > div { grid-column: 1 / -1; }
+  .proj { grid-template-columns: 120px minmax(0, 1fr); gap: 1.1rem; }
+  .proj .shot { border-width: 4px; border-radius: 16px; }
+  .proj .shot img { border-radius: 11px; }
   .skills div { grid-template-columns: 1fr; }
 }
 @media print { .day, .web, .top ul, .actions { display: none; } .hero { padding-bottom: 0; } }
